@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bis · Langhe Nebbiolo · Matthew Carucci</title>
+<meta name="description" content="Bis: a small Langhe Nebbiolo from Vergne di Barolo, made by Matthew Carucci. First release 2027.">
+<style>
+@font-face{font-family:CG;src:url(fonts/cg.ttf);font-weight:300 700}
+@font-face{font-family:CG;src:url(fonts/cgi.ttf);font-style:italic;font-weight:300 700}
+@font-face{font-family:LB;src:url(fonts/lb.ttf);font-weight:400 900}
+@font-face{font-family:CSC;src:url(fonts/csc.ttf)}
+:root{color-scheme:light dark;--bg:light-dark(#efe6d6,#1d1420);--paper:light-dark(#f6efe3,#271b2b);--ink:light-dark(#3a2341,#efe6d6);--soft:light-dark(#6f5a78,#c9b8cf);--deep:#3a2341;--gold:#a8894f;--ox:#5b1f2b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 CG,Georgia,serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;max-width:1140px;margin:0 auto}
+nav b{font:700 26px LB,serif;letter-spacing:.18em}
+nav div{display:flex;gap:22px;flex-wrap:wrap;font:15px CSC,serif}
+nav div a{text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding:30px 24px 70px;max-width:1140px;margin:0 auto}
+.hero h1{font:700 clamp(80px,14vw,150px)/1 LB,serif;letter-spacing:.2em;margin:0 0 18px}
+.hero .en{font:italic 500 clamp(22px,2.6vw,28px)/1.35 CG,serif;margin:0 0 10px;max-width:30ch}
+.hero .it{color:var(--soft);font:italic 19px/1.4 CG,serif;margin:0 0 26px;max-width:36ch}
+.sig{font:17px CSC,serif;letter-spacing:.12em;color:var(--soft)}
+.lab{background:var(--paper);padding:22px;box-shadow:0 18px 40px rgba(40,20,40,.18)}
+.lab img{width:100%;display:block}
+.rule{height:1px;background:var(--gold);max-width:1092px;margin:0 auto}
+section{padding:72px 0}
+h2{font:600 clamp(32px,4vw,44px)/1.1 CG,serif;margin:0 0 20px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.it2{color:var(--soft);font-style:italic}
+.ph{background:var(--deep);color:#e9dcc9;display:flex;align-items:flex-end;padding:18px;font:italic 17px CG,serif;min-height:320px;position:relative;overflow:hidden}
+.ph::before{content:"";position:absolute;inset:0;background:url(img/emblem.png) center/auto 70% no-repeat;opacity:.13;filter:invert(1)}
+.ph span{position:relative}
+.band{background:var(--deep);color:#efe6d6}
+.band .it2{color:#c9b8cf}
+.q{font:italic 500 clamp(26px,3.4vw,38px)/1.3 CG,serif;margin:0 0 8px}
+.wines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.wine{background:var(--paper);padding:26px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start}
+.wine img{width:100%;box-shadow:0 6px 16px rgba(40,20,40,.15)}
+.wine h3{font:600 26px/1.15 CG,serif;margin:0 0 6px}
+.wine p{margin:0 0 10px}
+.facts{font-size:15px;color:var(--soft)}
+.btn{display:inline-block;border:1px solid var(--ink);padding:10px 18px;font:15px CSC,serif;letter-spacing:.06em;text-decoration:none;min-height:44px}
+.where{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:10px}
+.where div{border-top:1px solid var(--gold);padding-top:14px}
+.where b{font:600 20px CG,serif;display:block}
+form{display:grid;gap:12px;max-width:520px}
+input,textarea{font:16px CG,serif;padding:12px;border:1px solid var(--soft);background:var(--paper);color:var(--ink)}
+button{font:16px CSC,serif;padding:12px 18px;background:#efe6d6;color:#3a2341;border:0;min-height:44px;cursor:pointer;justify-self:start}
+footer{background:var(--deep);color:#c9b8cf;padding:40px 0;font-size:15px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.note{font:13px/1.4 system-ui,sans-serif;background:#fff6c9;color:#5a4a00;padding:6px 10px;display:inline-block;margin-top:10px}
+@media(max-width:820px){.hero,.two,.wines{grid-template-columns:minmax(0,1fr)}.where{grid-template-columns:minmax(0,1fr)}.wine{grid-template-columns:110px minmax(0,1fr)}.lab{max-width:380px}}
+</style>
+</head>
+<body>
+<nav><b>BIS</b><div><a href="#story">Story</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+  <div>
+    <h1>BIS</h1>
+    <p class="en">What an audience calls out when a moment is too good to end.</p>
+    <p class="it">Lo si chiede quando un momento è troppo bello per finire.</p>
+    <p class="sig">Matthew Carucci · Langhe Nebbiolo · Vergne di Barolo</p>
+  </div>
+  <div class="lab"><img src="img/nebbiolo.jpg" alt="Bis Langhe Nebbiolo label: shears and grape cluster emblem above BIS"></div>
+</header>
+<div class="rule"></div>
+
+<section id="story"><div class="w two">
+  <div>
+    <h2>Hands, head and heart</h2>
+    <p>Bis is a small wine from the Barolo hills, made by the person who prunes the vines and works the cellar. Nebbiolo, picked by hand in Vergne and made with a light touch, so the place speaks before the maker does.</p>
+    <p>The name has two meanings. On stage it is the call for an encore. In Italian it also points back to those who came before us, the <i>bisnonni</i>. Both are about something worth carrying on.</p>
+  </div>
+  <div>
+    <h2 class="it2" style="font-style:normal">Mani, testa e cuore</h2>
+    <p class="it2">Bis è un piccolo vino delle colline del Barolo, fatto da chi pota le viti e lavora in cantina. Nebbiolo vendemmiato a mano a Vergne, con un tocco leggero, perché il luogo parli prima di chi lo fa.</p>
+    <p class="it2">Il nome ha due significati: a teatro è la richiesta di un'altra esecuzione; in italiano richiama anche chi è venuto prima di noi, i bisnonni.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="w">
+  <p class="q">“No one steps in the same river twice.”</p>
+  <p class="it2">Nessuno si bagna due volte nello stesso fiume. Eraclito</p>
+  <p>The first vintage is resting in the cellar. First release planned for 2027.<br><span class="it2">La prima annata riposa in cantina. Prima uscita prevista nel 2027.</span></p>
+</div></section>
+
+<section id="contact"><div class="w">
+  <h2>Contact</h2>
+  <p>For trade enquiries or to hear when it is released, write to <a href="mailto:ciao@biswine.com">ciao@biswine.com</a>.</p>
+  <p class="it2">Scrivici in italiano o in inglese.</p>
+</div></section>
+
+<footer><div class="w"><span>Bis · Matthew Carucci · Vergne di Barolo (CN), Italia</span><span>© 2026</span></div></footer>
+</body>
+</html>
